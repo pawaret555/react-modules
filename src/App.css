@@ -208,6 +208,11 @@ main {
   width: 70%;
 }
 
+#faq .faq-accordion {
+  width: 70%;
+  text-align: left;
+}
+
 /* Footer Section */
 
 footer {
